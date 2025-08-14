@@ -1,0 +1,22 @@
+Proceso Totaleniba
+// 1.definir la variable 
+Definir, precioUnitario, cantidad , subtotal, porcentajeIVA, iva, total, como real; 
+// 2.Datos de la variable 
+Escribir "Precio unitario";
+Leer precioUnitario;
+Escribir "Cantidad:";
+Leer cantidad;
+Escribir "PorcentajeIVA";
+Leer porcentajeIVA;
+
+//3. proceso 
+subtotal <- precioUnitario * cantidad;
+iva <- subtotal * porcentajeIVA / 100;
+total <- subtotal + iva;
+ 
+//4. mostrar el resultado de la variable 
+escribir "Subtotal: ", subtotal;
+escribir "IVA (", porcentajeIVA, "%): ", iva;
+escribir "Total a pagar: ", total;
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

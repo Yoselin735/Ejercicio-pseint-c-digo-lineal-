@@ -1,0 +1,19 @@
+Proceso total_ser
+    // 1) Definir variables
+    Definir servicio1, servicio2, servicio3, total_servicios Como Real;
+
+    // 2) Leer datos
+    Escribir "Costo servicio 1 (ej. agua):"; 
+    Leer servicio1;
+    Escribir "Costo servicio 2 (ej. luz):"; 
+    Leer servicio2;
+    Escribir "Costo servicio 3 (ej. internet):"; 
+    Leer servicio3;
+
+    // 3) Proceso
+    total_servicios <- servicio1 + servicio2 + servicio3;
+
+    // 4) Mostrar resultado
+    Escribir "Total a pagar por los servicios: ", total_servicios;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

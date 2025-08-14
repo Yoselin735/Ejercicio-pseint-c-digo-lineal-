@@ -1,0 +1,18 @@
+Algoritmo ejemplo_variable
+    // 1. definir tipo de variable
+    Definir Cliente_N Como Cadena;
+    Definir Cliente_A Como Cadena;
+    Definir saludo Como Cadena;
+
+    // 2. tomar datos o asignación de variables
+    Escribir "hola---";
+    Cliente_N <- "Gabriela";
+    Cliente_A <- "Gomez";
+
+    // 3. proceso de datos
+    saludo <- "bienvenida " + Cliente_N + " " + Cliente_A;
+
+    // 4. mostrar resultados
+    Escribir saludo;
+FinAlgoritmo
+//Código realizado en 'Pseudocode' App for Android

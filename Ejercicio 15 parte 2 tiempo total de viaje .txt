@@ -1,0 +1,31 @@
+Proceso tiempo_total_viaje
+    // 1) Definir variables
+    Definir h1, m1, h2, m2, h3, m3, total_minutos, total_horas_decimal Como Real;
+
+    // 2) Leer datos tramo 1
+    Escribir "Tramo 1 - horas:"; 
+    Leer h1;
+    Escribir "Tramo 1 - minutos:"; 
+    Leer m1;
+
+    // 3) Leer datos tramo 2
+    Escribir "Tramo 2 - horas:"; 
+    Leer h2;
+    Escribir "Tramo 2 - minutos:"; 
+    Leer m2;
+
+    // 4) Leer datos tramo 3
+    Escribir "Tramo 3 - horas:"; 
+    Leer h3;
+    Escribir "Tramo 3 - minutos:"; 
+    Leer m3;
+
+    // 5) Proceso (convertir todo a minutos y luego a horas decimales)
+    total_minutos <- (h1 * 60 + m1) + (h2 * 60 + m2) + (h3 * 60 + m3);
+    total_horas_decimal <- total_minutos / 60;
+
+    // 6) Mostrar resultados
+    Escribir "Tiempo total del viaje en minutos: ", total_minutos;
+    Escribir "Tiempo total del viaje en horas (decimal): ", total_horas_decimal;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

@@ -1,0 +1,11 @@
+Algoritmo ejemplo4
+    // P me 1: Definir variable
+    Definir esEstudiante Como Logico;
+
+    // 2: Asignar valor a la variable
+    esEstudiante <- Verdadero;
+
+    // 3: Mostrar el resultado
+    Escribir "¿Es estudiante? ", esEstudiante;
+FinAlgoritmo
+//Código realizado en 'Pseudocode' App for Android

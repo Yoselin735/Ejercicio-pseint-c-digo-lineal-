@@ -1,0 +1,11 @@
+Algoritmo ejemplo3
+    //  1: Definir variable
+    Definir precio Como Real;
+
+    // 2: Asignar valor a la variable
+    precio <- 18.30;
+
+    //  3: Mostrar el resultado
+    Escribir "El precio del articulo es ", precio;
+FinAlgoritmo
+//Código realizado en 'Pseudocode' App for Android

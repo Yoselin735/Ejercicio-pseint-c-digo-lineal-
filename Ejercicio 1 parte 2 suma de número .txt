@@ -1,0 +1,21 @@
+
+Proceso Suma
+// 1.definir la variable 
+Definir, n1, n2, n3, n4,n5, total como Real;
+// 2.Datos de la variable 
+Escribir "Ingrese el primer numero:";
+Leer n1;
+Escribir "Ingrese el segundo numero:";
+Leer n2;
+ Escribir "Ingrese el tercer numero:";
+ Leer n3;
+Escribir "Ingrese el cuarto numero:";
+Leer n4;
+Escribir "Ingrese el cinto numero:";
+Leer n5;
+//3. proceso 
+total <- n1+n2+n3+n4+n5;
+//4. mostrar el resultado de la variable 
+Escribir "El resultado es: ",total;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

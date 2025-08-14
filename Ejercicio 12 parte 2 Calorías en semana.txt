@@ -1,0 +1,27 @@
+Proceso calorias_semana
+    // 1) Definir variables
+    Definir c_dia1, c_dia2, c_dia3, c_dia4, c_dia5, c_dia6, c_dia7, total_semana Como Real;
+
+    // 2) Leer datos (7 días)
+    Escribir "Calorias dia 1 (lunes):";
+    Leer c_dia1;
+    Escribir "Calorias dia 2 (martes):";
+    Leer c_dia2;
+    Escribir "Calorias dia 3 (miercoles):";
+    Leer c_dia3;
+    Escribir "Calorias dia 4 (jueves):";
+    Leer c_dia4;
+    Escribir "Calorias dia 5 (viernes):";
+    Leer c_dia5;
+    Escribir "Calorias dia 6 (sabado):";
+    Leer c_dia6;
+    Escribir "Calorias dia 7 (domingo):";
+    Leer c_dia7;
+
+    // 3) Proceso
+    total_semana <- c_dia1 + c_dia2 + c_dia3 + c_dia4 + c_dia5 + c_dia6 + c_dia7;
+
+    // 4) Mostrar resultado
+    Escribir "Total de calorias en la semana: ", total_semana;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

@@ -1,0 +1,25 @@
+Proceso imc_dos_personas
+    // 1) Definir variables
+    Definir peso1, altura1, imc1, peso2, altura2, imc2 Como Real;
+
+    // 2) Datos persona 1
+    Escribir "Persona 1 - peso (kg):";
+    Leer peso1;
+    Escribir "Persona 1 - altura (m):";
+    Leer altura1;
+
+    // 3) Datos persona 2
+    Escribir "Persona 2 - peso (kg):";
+    Leer peso2;
+    Escribir "Persona 2 - altura (m):";
+    Leer altura2;
+
+    // 4) Proceso
+    imc1 <- peso1 / (altura1 * altura1);
+    imc2 <- peso2 / (altura2 * altura2);
+
+    // 5) Resultados
+    Escribir "IMC persona 1: ", imc1;
+    Escribir "IMC persona 2: ", imc2;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

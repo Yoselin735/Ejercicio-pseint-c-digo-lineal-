@@ -1,0 +1,14 @@
+Proceso GananciaNeta
+// 1.definir la variable 
+Definir ,ingresos, gastos, gananciaNeta, como real; 
+// 2.Datos de la variable 
+escribir "Ingrese los ingresos totales:";
+leer ingresos;
+escribir "Ingrese los gastos totales:";
+leer gastos;
+//3. proceso 
+gananciaNeta <- ingresos - gastos;
+//4. mostrar el resultado de la variable 
+escribir "La ganancia neta es: ", gananciaNeta;
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

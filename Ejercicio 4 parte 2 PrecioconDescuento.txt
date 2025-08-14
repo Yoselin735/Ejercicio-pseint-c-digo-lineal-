@@ -1,0 +1,19 @@
+Proceso PrecioconDescuento
+// 1.definir la variable 
+Definir,  precioOriginal, porcentajeDescuento, descuento, precioFinal , como real; 
+// 2.Datos de la variable 
+Escribir "PrecioOriginal";
+Leer precioOriginal;
+Escribir "PorcentajeDescuento";
+Leer porcentajeDescuento;
+
+
+//3. proceso 
+
+ descuento <- precioOriginal * porcentajeDescuento / 100;
+precioFinal <- precioOriginal - descuento;
+//4. mostrar el resultado de la variable 
+escribir "Descuento: ", descuento;
+escribir "Precio final con descuento: ", precioFinal;
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

@@ -1,0 +1,11 @@
+ Algoritmo ejemplo2
+    //  1: Definir variable
+    Definir edad Como Entero;
+
+    //  2: Asignar valor a la variable
+    edad <- 18;
+
+    //  3: Mostrar resultado en pantalla
+    Escribir "Tienes ", edad, " años";
+FinAlgoritmo
+//Código realizado en 'Pseudocode' App for Android

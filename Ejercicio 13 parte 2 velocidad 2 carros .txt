@@ -1,0 +1,29 @@
+Proceso velocidad_dos_carros
+    // 1) Definir variables
+    Definir d1, t1, v1, d2, t2, v2 Como Real;
+
+    // 2) Entradas
+    Escribir "Carro 1 - distancia (km):"; Leer d1;
+    Escribir "Carro 1 - tiempo (horas):"; Leer t1;
+
+    Escribir "Carro 2 - distancia (km):"; Leer d2;
+    Escribir "Carro 2 - tiempo (horas):"; Leer t2;
+
+    // 3) Proceso
+    Si t1 > 0 Entonces
+        v1 <- d1 / t1;
+    Sino
+        v1 <- 0;
+    FinSi
+
+    Si t2 > 0 Entonces
+        v2 <- d2 / t2;
+    Sino
+        v2 <- 0;
+    FinSi
+
+    // 4) Salidas
+    Escribir "Velocidad promedio carro 1 (km/h): ", v1;
+    Escribir "Velocidad promedio carro 2 (km/h): ", v2;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

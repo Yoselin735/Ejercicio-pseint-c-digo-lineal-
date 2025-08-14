@@ -1,0 +1,12 @@
+Proceso celsiusaaAfahrenheit 
+// 1.definir la variable 
+Definir, Celsius, Fahrenheit,como real; 
+// 2.Datos de la variable 
+Escribir "Temperatura en Celsius";
+Leer Celsius;
+//3. proceso 
+Fahrenheit <- (Celsius * 9 / 5) + 32 ;
+//4. mostrar el resultado de la variable 
+escribir Celsius " °C equivale a ", Fahrenheit, " °F";
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

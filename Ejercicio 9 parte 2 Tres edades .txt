@@ -1,0 +1,25 @@
+
+Proceso EdadesTres
+    // 1) Definir variables
+    Definir nac1, nac2, nac3, anio1, anio2, anio3, edad1, edad2, edad3 Como Entero;
+
+    // 2) Entrada de datos
+    Escribir "Anio de nacimiento persona 1:"; Leer nac1;
+    Escribir "Anio de nacimiento persona 2:"; Leer nac2;
+    Escribir "Anio de nacimiento persona 3:"; Leer nac3;
+
+    Escribir "Anio actual persona 1:"; Leer anio1;
+    Escribir "Anio actual persona 2:"; Leer anio2;
+    Escribir "Anio actual persona 3:"; Leer anio3;
+
+    // 3) Proceso (edad = anio actual - nacimiento)
+    edad1 <- anio1 - nac1;
+    edad2 <- anio2 - nac2;
+    edad3 <- anio3 - nac3;
+
+    // 4) Salida
+    Escribir "Edad de la persona 1: ", edad1;
+    Escribir "Edad de la persona 2: ", edad2;
+    Escribir "Edad de la persona 3: ", edad3;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

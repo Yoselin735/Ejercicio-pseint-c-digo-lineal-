@@ -1,0 +1,37 @@
+
+Proceso Suma
+// 1.definir la variable 
+Definir, n11, n12, n13, n21,n22, n23,n31,n32, n33, como entero ;
+Definir,prom1, prom2, prom3,promgeneral como real; 
+// 2.Datos de la variable 
+Escribir "Materia 1- Nota 1:";
+Leer n11;
+Escribir "Materia 1- Nota 2:";
+Leer n12 ;
+ Escribir "Materia 1- Nota 3:";
+ Leer n13;
+Escribir "Materia 2- Nota 1:";
+Leer n21;
+Escribir " Materia 2- Nota 2 :";
+Leer n22;
+Escribir " Materia 2- Nota 3:";
+Leer n23;
+Escribir " Materia 3- Nota 1:";
+Leer n31;
+Escribir " Materia 3- Nota2 :";
+Leer n32;
+Escribir " Materia 3- Nota 3:";
+Leer n33;
+//3. proceso 
+prom1 <- (n11 + n12 + n13) / 3;
+prom2 <- (n21 + n22 + n23) / 3;
+prom3 <- (n31 + n32 + n33) / 3;
+promgeneral <- (prom1 + prom2 + prom3) /3;
+ 
+//4. mostrar el resultado de la variable 
+Escribir "Promedio materia 1: ",prom1;
+    Escribir "Promedio materia 2: ", prom2;
+    Escribir "Promedio materia 3: ", prom3;
+    Escribir "Promedio general: ", promgeneral;
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

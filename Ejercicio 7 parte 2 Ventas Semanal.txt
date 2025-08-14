@@ -1,0 +1,24 @@
+Proceso VentaSsemanal
+// 1.definir la variable 
+Definir,lun,mar,mie,jue,vie,sab,dom,totalSemana  ,como real; 
+// 2.Datos de la variable 
+escribir "Ventas lunes:";
+leer lun;
+escribir "Ventas martes:";
+leer mar;
+escribir "Ventas miércoles:";
+leer mie;
+escribir "Ventas jueves:";
+leer jue;
+escribir "Ventas viernes:";
+leer vie;
+escribir "Ventas sábado:";
+leer sab;
+escribir "Ventas domingo:";
+leer dom;
+//3. proceso 
+totalSemana <- lun + mar + mie + jue + vie + sab + dom;
+//4. mostrar el resultado de la variable 
+escribir "Total de ventas de la semana: ", totalSemana;
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

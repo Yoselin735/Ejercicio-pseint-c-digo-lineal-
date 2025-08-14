@@ -1,0 +1,31 @@
+Proceso ventas_compacto
+    // 1) Definir variables
+    Definir u1, p1, u2, p2, u3, p3, total_unidades, total_pago Como Real;
+
+    // 2) Leer datos producto 1
+    Escribir "Producto 1 - unidades:"; 
+    Leer u1;
+    Escribir "Producto 1 - precio unitario:"; 
+    Leer p1;
+
+    // 3) Leer datos producto 2
+    Escribir "Producto 2 - unidades:"; 
+    Leer u2;
+    Escribir "Producto 2 - precio unitario:"; 
+    Leer p2;
+
+    // 4) Leer datos producto 3
+    Escribir "Producto 3 - unidades:"; 
+    Leer u3;
+    Escribir "Producto 3 - precio unitario:"; 
+    Leer p3;
+
+    // 5) Proceso 
+    total_unidades <- u1 + u2 + u3;
+    total_pago <- (u1 * p1) + (u2 * p2) + (u3 * p3);
+
+    // 6) Mostrar resultados
+    Escribir "Total unidades vendidas: ", total_unidades;
+    Escribir "Total a pagar: ", total_pago;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

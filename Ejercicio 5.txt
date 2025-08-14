@@ -1,0 +1,11 @@
+Algoritmo ejemplo5
+    // 1. Definir variable
+    Definir letra Como Cadena;
+
+    // 2. Asignar valor (cadena: comillas dobles)
+    letra <- "A";
+
+    // 3. Mostrar resultado
+    Escribir "La letra asignada es ", letra;
+FinAlgoritmo
+//Código realizado en 'Pseudocode' App for Android

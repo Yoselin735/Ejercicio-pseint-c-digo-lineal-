@@ -1,0 +1,17 @@
+Proceso AreaRectangulo
+// 1.definir la variable 
+Definir, base, altura, area, como real; 
+// 2.Datos de la variable 
+Escribir "Ingrese la base del rectángulo";
+Leer base;
+Escribir "Ingresar la altura del rectángulo";
+Leer altura;
+
+
+//3. proceso 
+
+ area<-base*altura;
+//4. mostrar el resultado de la variable 
+escribir " El área del rectángulo es", area;
+FinProceso 
+//Código realizado en 'Pseudocode' App for Android

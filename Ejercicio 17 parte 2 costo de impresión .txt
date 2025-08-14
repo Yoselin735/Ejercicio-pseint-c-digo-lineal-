@@ -1,0 +1,17 @@
+Proceso costo_impresion
+    // 1) Definir variables
+    Definir paginas, precio_por_pagina, subtotal Como Real;
+
+    // 2) Leer datos
+    Escribir "Número de páginas a imprimir:"; 
+    Leer paginas;
+    Escribir "Precio por página:"; 
+    Leer precio_por_pagina;
+
+    // 3) Proceso
+    subtotal <- paginas * precio_por_pagina;
+
+    // 4) Mostrar resultado
+    Escribir "Costo total de impresión: ", subtotal;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

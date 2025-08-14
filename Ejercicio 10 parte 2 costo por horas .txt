@@ -1,0 +1,18 @@
+
+Proceso costo_por_hora
+    // 1) Definir variables
+    Definir tiempo_horas, tarifa_hora, costo_total Como Real;
+
+    // 2) Entrada de datos
+    Escribir "Tiempo en horas (puede ser decimal, ej. 1.5):";
+    Leer tiempo_horas;
+    Escribir "Tarifa por hora:";
+    Leer tarifa_hora;
+
+    // 3) Proceso
+    costo_total <- tiempo_horas * tarifa_hora;
+
+    // 4) Salida de resultados
+    Escribir "El costo total es: ", costo_total;
+FinProceso
+//Código realizado en 'Pseudocode' App for Android
